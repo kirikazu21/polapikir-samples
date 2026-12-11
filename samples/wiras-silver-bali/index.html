@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Konsep website untuk Wira's Silver Bali: susun paket perhiasan perak tiga bulanan, minta harga satu set lewat WhatsApp.">
+<meta property="og:title" content="Wira's Silver Bali, perhiasan tiga bulanan (konsep)">
+<meta property="og:description" content="Konsep oleh Polapikir Studio. Bukan situs resmi.">
+<title>Wira's Silver Bali, perhiasan tiga bulanan | Konsep oleh Polapikir Studio</title>
+<style>
+@font-face{font-family:Spectral;src:url(fonts/spectral-300-normal.woff2) format("woff2");font-weight:300;font-display:swap}
+@font-face{font-family:Spectral;src:url(fonts/spectral-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Spectral;src:url(fonts/spectral-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Work Sans";src:url(fonts/work-sans-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Work Sans";src:url(fonts/work-sans-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+:root{--paper:#F1F0EC;--paper2:#E2E0DA;--ink:#23302B;--soft:#4F5B55;--mirah:#9E3431;--silver:#D6D3D6;--wood:#43352B}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Work Sans",system-ui,sans-serif;font-size:17px;line-height:1.55;background:var(--paper);color:var(--ink)}
+img{display:block;width:100%;height:auto}
+a{color:inherit}
+.strip{background:var(--paper2);font-size:14px;padding:10px 20px;text-align:center}
+.strip a{display:inline-block;padding:6px 0;text-underline-offset:3px}
+header{position:sticky;top:0;z-index:5;background:var(--paper);display:flex;justify-content:space-between;align-items:center;padding:14px 20px;transition:padding .25s}
+header.small{padding:8px 20px;box-shadow:0 1px 0 #d9cfbd}
+.wm{font-family:Spectral,serif;font-weight:400;font-size:21px;text-decoration:none}
+header a.s{font-size:15px;font-weight:500;min-height:44px;display:inline-flex;align-items:center}
+h1,h2,h3{font-family:Spectral,serif;font-weight:300;line-height:1.05;letter-spacing:-.015em}
+h1 em,h2 em{font-style:italic;font-weight:400}
+.hook{display:flex;flex-direction:column}
+.hook figure{order:-1}
+.hook .t{padding:24px 20px 26px}
+h1{font-size:clamp(2.5rem,10.6vw,4.8rem)}
+.lede{margin-top:14px;font-size:19px;max-width:32ch;color:var(--soft)}
+.hook img{height:24vh;object-fit:cover}
+.hook h1{font-size:clamp(2.2rem,9.6vw,4.8rem)}
+.cap{font-size:13px;color:var(--soft);padding:8px 20px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:999px;background:var(--wood);color:#fff;font:500 16px "Work Sans",sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .15s}
+.btn:active{transform:scale(.97)}
+:focus-visible{outline:3px solid var(--mirah);outline-offset:3px}
+section{padding:64px 20px}
+.word{border-block:1px solid var(--ink);display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:baseline;padding:22px 20px}
+.word b{font-family:Spectral,serif;font-weight:400;font-style:italic;font-size:34px}
+.word p{font-size:16px;color:var(--soft)}
+.build h2{font-size:clamp(2.1rem,9vw,3.6rem);max-width:14ch}
+.build .sub{margin-top:12px;color:var(--soft);max-width:36ch}
+.paket{margin-top:26px;display:grid;gap:10px}
+.paket{gap:0!important;border-top:1px solid var(--ink)}
+.item{display:grid;grid-template-columns:28px 1fr;gap:14px;align-items:start;padding:16px 0;border-bottom:1px solid #cfccc4;cursor:pointer}
+.item:has(input:checked) b{color:var(--mirah)}
+.item input{width:22px;height:22px;margin-top:3px;accent-color:var(--ink)}
+.item b{font-weight:500}
+.item small{display:block;font-size:14px;color:var(--soft)}
+.ph{background:var(--paper2);padding:1px 6px;border-radius:4px;font-size:14px;color:var(--ink)}
+.zod{margin-top:26px}
+.zod p{font-weight:500;font-size:15px}
+.zgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}
+.zgrid button{min-height:52px;border-radius:12px;border:1.5px solid #cfc4b0;background:var(--paper);font:500 14px "Work Sans",sans-serif;color:var(--ink);cursor:pointer}
+.zgrid button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.fields{display:grid;gap:14px;margin-top:22px}
+.fields label{font-weight:500;font-size:15px}
+.fields input{width:100%;min-height:52px;padding:0 14px;border-radius:12px;border:1.5px solid var(--soft);font:400 17px "Work Sans",sans-serif;background:#fff;color:var(--ink)}
+.sum{margin-top:28px;background:var(--ink);color:var(--paper);border-radius:20px;padding:22px}
+.sum h3{font-size:26px;font-weight:400}
+.sum ul{list-style:none;margin-top:12px;min-height:24px}
+.sum li{padding:8px 0;border-bottom:1px solid #3f4d47;font-size:16px;animation:in .35s ease}
+@keyframes in{from{opacity:0;transform:translateY(6px)}}
+.sum :focus-visible,.dark :focus-visible{outline-color:var(--paper)}
+.sum .btn{margin-top:18px;background:var(--paper);color:var(--ink)}
+.sum .empty{opacity:.8;font-size:15px}
+.dark{background:var(--wood);color:var(--paper)}
+.dark h2{font-size:clamp(2rem,8.4vw,3.2rem)}
+.faq{margin-top:22px;border-top:1px solid #6b5a4c}
+.faq details{border-bottom:1px solid #6b5a4c}
+.faq summary{min-height:56px;display:flex;align-items:center;cursor:pointer;font-weight:500;font-size:17px}
+.faq p{padding-bottom:16px;opacity:.92}
+.faq .ph{background:#5a4a3d;color:var(--paper)}
+.story{display:grid;gap:22px}
+.story .big img{aspect-ratio:4/5;object-fit:cover}
+.story .big figcaption{font-size:13px;color:var(--soft);margin-top:6px}
+.story h2{font-size:clamp(2.2rem,9vw,3.6rem)}
+.story p{margin-top:14px;font-family:Spectral,serif;font-size:21px;line-height:1.45;max-width:30ch}
+.story .small{width:56%;margin:26px 0 0 auto}
+.story .small img{aspect-ratio:1/1;object-fit:cover}
+.story figcaption{font-size:14px;margin-top:8px;color:var(--soft)}
+@media(min-width:900px){.story{grid-template-columns:6fr 5fr;gap:72px;align-items:center}}
+.visit h2{font-size:clamp(2rem,8.4vw,3.2rem)}
+.visit dl{margin-top:20px;border-top:1px solid var(--ink)}
+.visit dl div{display:grid;grid-template-columns:120px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid #d9cfbd}
+.visit dt{color:var(--soft)}
+footer{padding:36px 20px 64px;font-size:14px;color:var(--soft)}
+@media(min-width:900px){
+ .hook{display:grid;grid-template-columns:5fr 7fr;align-items:center}
+ .hook figure{order:0}
+ .hook .t{padding:0 56px}
+ .hook img{height:calc(100vh - 110px)}
+ .cap{grid-column:2;padding:8px 0 0}
+ section{padding:96px 64px}
+ .word{padding:26px 64px}
+ .build .in{display:grid;grid-template-columns:7fr 5fr;gap:64px;align-items:start}
+ .sum{position:sticky;top:90px;margin-top:0}
+ .zgrid{grid-template-columns:repeat(6,1fr)}
+ .dark .in,.visit .in{display:grid;grid-template-columns:1fr 1fr;gap:72px}
+ footer{padding:40px 64px 72px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+.strip a{min-height:44px;display:inline-flex!important;align-items:center;padding:0!important}.wm,.wordmark{min-height:44px;display:inline-flex;align-items:center}header nav a{min-height:44px;display:inline-flex!important;align-items:center;padding:0!important}
+.cth{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.02em;padding:0 6px;border:1px solid currentColor;border-radius:3px;margin-left:6px;opacity:1;vertical-align:middle;line-height:1.6}
+.rev{display:grid;gap:12px;margin-top:22px}
+.rev blockquote{padding:16px;border-left:3px solid currentColor;background:rgba(127,127,127,.08)}
+.rev cite{display:block;font-style:normal;font-size:14px;margin-top:6px;opacity:.8}
+</style>
+</head>
+<body>
+<div class="strip">Konsep oleh Polapikir Studio untuk Wira's Silver Bali. Bukan situs resmi. <a href="https://www.instagram.com/polapikirstudio/" rel="noopener">@polapikirstudio</a></div>
+<header id="top"><a class="wm" href="#top">Wira's Silver Bali</a><a class="s" href="#susun">Susun paket</a></header>
+
+<main>
+<!-- Bukti: bio "Perhiasan bayi nelu bulanin terlengkap di Bali", caption DZ6vmjZEZR6 tentang selaka. -->
+<section class="hook" style="padding:0">
+  <div class="t">
+    <h1>Perhiasan pertama, <em>doa pertama.</em></h1>
+    <p class="lede">Perhiasan perak 925 untuk upacara tiga bulanan, dibuat pengrajin lokal Bali di Celuk. Susun paketnya di sini, admin kirim harga satu set lewat WhatsApp.</p>
+    <a class="btn" style="margin-top:22px" href="#susun">Susun paket si kecil</a>
+  </div>
+  <figure><img src="https://images.unsplash.com/photo-1780329925494-8500b1501d74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=70&w=900" width="900" height="600" alt="Ilustrasi: bayi memakai gelang perak"><figcaption class="cap">Foto ilustrasi dari Unsplash, bukan produk Wira's Silver Bali. Foto asli dipasang saat website jadi.</figcaption></figure>
+</section>
+
+<!-- Bukti: caption DZ6vmjZEZR6 "Masih bingung selaka itu apa? Ternyata selaka adalah sebutan Bali untuk perak." -->
+<div class="word"><b>Selaka</b><p>Sebutan Bali untuk perak. Dalam tradisi, dipercaya sebagai simbol kebersihan dan perlindungan untuk si kecil.</p></div>
+
+<!-- Bukti: komentar "Info harga kak" berulang 6 kali di DNFX1_kxv57, "Satu setnya berapa nggih?", "Taurus kaka gak ada", "Pisces gak ada kak?". Fitur andalan: penyusun paket dengan stok zodiak, dikirim ke WA dalam satu pesan. -->
+<section class="build" id="susun" aria-labelledby="bH">
+  <div class="in">
+    <div>
+      <h2 id="bH">Susun paket <em>tiga bulanan.</em></h2>
+      <p class="sub">Centang yang dibutuhkan. Data hanya dipakai untuk isi pesan WhatsApp. Admin balas dengan harga satu set, jadi nggak perlu tanya satu per satu.</p>
+      <div class="paket" id="paket">
+        <label class="item"><input type="checkbox" value="Paket Tri Hita Karana dengan permata mirah" data-z="0"><span><b>Paket Tri Hita Karana</b><small>Perak 925 dengan permata mirah. Isi paket: gelang tangan, gelang kaki, badong, dan cincin <span class="cth">contoh</span>. Mulai Rp2.500.000 <span class="cth">contoh</span></small></span></label>
+        <label class="item"><input type="checkbox" value="Gelang bayi perak 925 model lilit"><span><b>Gelang lilit perak 925</b><small>Rp717.000 sampai Rp1.757.000 di toko Shopee Wira's, Des 2026.</small></span></label>
+        <label class="item"><input type="checkbox" value="Badong ukir" data-z="0"><span><b>Badong ukir</b><small>Model paling laris, dibuat pengrajin lokal Bali. Mulai Rp450.000 <span class="cth">contoh</span></small></span></label>
+        <label class="item"><input type="checkbox" value="Badong zodiak" data-z="1" id="zCheck"><span><b>Badong zodiak</b><small>Dicocokkan dengan zodiak si kecil. Mulai Rp500.000 <span class="cth">contoh</span></small></span></label>
+        <label class="item"><input type="checkbox" value="Perhiasan nama"><span><b>Perhiasan nama</b><small>Nama si kecil di perak. Hadiah pertama dari orang tua. Mulai Rp350.000 <span class="cth">contoh</span></small></span></label>
+      </div>
+      <div class="zod" id="zod" hidden>
+        <fieldset style="border:0"><legend style="font-weight:500;font-size:15px">Zodiak si kecil</legend>
+        <div class="zgrid" role="group" aria-label="Pilih zodiak"><noscript>Tulis zodiak di pesan WhatsApp.</noscript></div></fieldset>
+        <p id="zStock" aria-live="polite" style="margin-top:10px;font-size:15px">Pilih zodiak untuk melihat stok <span class="cth">contoh</span>.</p>
+      </div>
+      <div class="fields">
+        <div><label for="nm">Nama si kecil</label><p id="nmHint" style="font-size:14px;color:var(--soft)">Dipakai kalau Perhiasan nama dicentang.</p><input id="nm" autocomplete="off" placeholder="Boleh dikosongkan"></div>
+        <div><label for="dt">Tanggal upacara</label><input id="dt" type="date"></div>
+        <div><label for="ct">Dikirim ke kota</label><input id="ct" autocomplete="address-level2" placeholder="Misal Denpasar, Surabaya, Jakarta"></div>
+      </div>
+    </div>
+    <aside class="sum">
+      <h3>Isi paketmu</h3>
+      <ul id="list" aria-live="polite"><li class="empty">Belum ada yang dicentang.</li></ul>
+      <a class="btn" id="send" href="https://wa.me/628000000000?text=Halo%20Wira%27s%20Silver%20Bali%2C%20aku%20mau%20tanya%20harga%20satu%20set%20untuk%20tiga%20bulanan." rel="noopener">Minta harga satu set di WhatsApp</a>
+    </aside>
+  </div>
+</section>
+
+<!-- Bukti: komentar "Apa perak bisa menghitam kak" (DNFX1_kxv57). -->
+<section class="dark" aria-labelledby="fH">
+  <div class="in">
+    <div><h2 id="fH">Yang sering ditanya <em>Bunda dan Ayah.</em></h2>
+    <p style="color:var(--paper);margin-top:14px"><a href="https://shopee.co.id/wirasilverbali" rel="noopener" style="min-height:44px;display:inline-flex;align-items:center;font-weight:600;text-underline-offset:4px">Baca ulasan pembeli di toko Shopee Wira's Silver Bali</a></p></div>
+    <div class="faq">
+      <details><summary>Apakah perak bisa menghitam?</summary><p>Bisa, perak bereaksi dengan udara dan keringat. Simpan di kantong kain kering, lap dengan kain poles perak, dan bawa ke toko untuk poles ulang <span class="cth">contoh</span>.</p></details>
+      <details><summary>Kami tinggal di luar Bali, bisa kirim?</summary><p>Bisa. Dikirim dari Celuk dengan kotak berbantalan, 2 sampai 4 hari ke Jawa <span class="cth">contoh</span>. Ongkir dihitung admin sesuai kota.</p></details>
+      <details><summary>Perhiasan warisan dari keluarga boleh dipakai?</summary><p>Bisa. Bawa ke toko untuk dicek kait dan ukurannya, lalu dipoles atau disesuaikan <span class="cth">contoh</span>.</p></details>
+      <details><summary>Aman dipakai bayi tiga bulan?</summary><p>Perhiasan kecil bisa tertelan atau tersangkut. Pakaikan hanya selama upacara dengan pengawasan orang tua, lalu lepas, terutama sebelum tidur. Kait dan ukuran tiap produk dijelaskan admin saat pemesanan <span class="cth">contoh</span>.</p></details>
+      <details><summary>Bagaimana tahu perhiasannya asli perak?</summary><p>Bio Instagram Wira's menyebut keaslian teruji Sucofindo. Hasil uji bisa ditunjukkan di toko <span class="cth">contoh</span>.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- Bukti: caption DZ6vmjZEZR6 (selaka) dan DNFX1_kxv57 (badong ukir, pengrajin lokal Bali). -->
+<section class="story" aria-labelledby="sH">
+  <figure class="big"><img src="https://images.unsplash.com/photo-1772442125267-7640b4b5f2fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=70&w=900" width="900" height="1200" alt="Ilustrasi: pengrajin menggarap perhiasan di meja kerja" loading="lazy"><figcaption>Foto ilustrasi, bukan pengrajin Wira's.</figcaption></figure>
+  <div class="st">
+    <h2 id="sH">Kenapa <em>perak?</em></h2>
+    <p>Cukup sekali beli. Perak 925 bisa dipoles ulang saat menghitam, lalu disimpan sebagai kenang kenangan atau dipakai adiknya kelak.</p>
+    <figure class="small"><img src="https://images.unsplash.com/photo-1676301086281-e65f219c7f22?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&q=70&w=900" width="900" height="600" alt="Ilustrasi: liontin perak pada rantai" loading="lazy"><figcaption>Perhiasan nama: nama si kecil di perak. Foto ilustrasi.</figcaption></figure>
+  </div>
+</section>
+
+<section aria-labelledby="rvH"><h2 id="rvH" style="font-size:clamp(1.9rem,8vw,3rem)">Contoh ulasan.</h2><p style="font-size:15px;margin-top:8px">Ilustrasi untuk konsep, bukan ulasan asli. Ulasan asli dari pembeli dipasang saat website jadi.</p><div class="rev"><blockquote>"Paketnya lengkap, tinggal pakai di hari upacara. Ukiran badongnya halus."<cite>Bunda <span class="cth">contoh</span></cite></blockquote><blockquote>"Kami di luar Bali, kirimannya sampai rapi dan nama anak terukir jelas."<cite>Ayah <span class="cth">contoh</span></cite></blockquote></div></section>
+<section class="visit" aria-labelledby="vH" style="background:var(--paper2)">
+  <div class="in">
+    <h2 id="vH">Mampir ke <em>Celuk.</em></h2>
+    <dl>
+      <div><dt>Buka</dt><dd>Senin sampai Sabtu, 08.30 sampai 17.30</dd></div>
+      <div><dt>Alamat</dt><dd>Jalan Raya Celuk No. 39, Celuk, Gianyar, Bali</dd></div>
+      <div><dt>WhatsApp</dt><dd><a href="https://wa.me/628000000000" rel="noopener" style="min-height:44px;display:inline-flex;align-items:center">0800 0000 0000 (nomor contoh)</a></dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer><p>Konsep oleh Polapikir Studio untuk Wira's Silver Bali. Bukan situs resmi. Semua foto adalah foto ilustrasi dari Unsplash (Rohit Dey, GN Group, Ian Talmacs), bukan foto produk Wira's Silver Bali. Nomor WhatsApp adalah nomor contoh. Harga gelang lilit dan alamat toko dari sumber publik. Harga lain, stok zodiak, isi paket, jawaban FAQ yang berlabel, dan ulasan adalah data contoh berlabel "contoh", diganti data asli saat website jadi.</p></footer>
+
+<script>
+(function(){
+  var ZS={Taurus:"habis, pre-order sekitar 7 hari",Pisces:"sisa 1",Leo:"sisa 2"};var Z=["Aries","Taurus","Gemini","Cancer","Leo","Virgo","Libra","Scorpio","Sagitarius","Capricorn","Aquarius","Pisces"],zod="",$=function(i){return document.getElementById(i)};
+  var g=document.querySelector(".zgrid");g.innerHTML=Z.map(function(z){return '<button type="button" aria-pressed="false">'+z+"</button>"}).join("");
+  g.querySelectorAll("button").forEach(function(b){b.addEventListener("click",function(){g.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});zod=b.textContent;$("zStock").innerHTML="Badong "+zod+": "+(ZS[zod]||"ready")+" <span class=\"cth\">contoh</span>";render()})});
+  document.querySelectorAll("#paket input,#nm,#dt,#ct").forEach(function(i){i.addEventListener("input",render);i.addEventListener("change",render)});
+  var BL=["Januari","Februari","Maret","April","Mei","Juni","Juli","Agustus","September","Oktober","November","Desember"];
+  function fmt(v){var a=v.split("-");return +a[2]+" "+BL[+a[1]-1]+" "+a[0]}
+  function render(){
+    var it=[].slice.call(document.querySelectorAll("#paket input:checked")).map(function(x){return x.value});
+    $("zod").hidden=!$("zCheck").checked;
+    var rows=it.map(function(v){if(v==="Badong zodiak"&&zod){v+=" "+zod;if(ZS[zod])v+=" (stok di web: "+ZS[zod]+")"}if(v==="Perhiasan nama"&&$("nm").value.trim())v+=": "+$("nm").value.trim();return v});
+    var nmv=$("nm").value.trim();var nmExtra=(nmv&&it.indexOf("Perhiasan nama")<0)?" Nama si kecil: "+nmv+".":"";
+    var L=$("list");var prev=L.querySelectorAll("li:not(.empty)").length;
+    L.innerHTML=rows.length?rows.map(function(r,i){return "<li"+(i<prev?' style="animation:none"':"")+">"+r.replace(/&/g,"&amp;").replace(/</g,"&lt;")+"</li>"}).join(""):'<li class="empty">Belum ada yang dicentang.</li>';
+    var t="Halo Wira's Silver Bali. Aku mau tanya harga satu set untuk tiga bulanan. Isi: "+(rows.length?rows.join(", "):"belum tahu, minta saran")+"."+($("dt").value?" Upacara tanggal "+fmt($("dt").value)+".":"")+($("ct").value.trim()?" Dikirim ke "+$("ct").value.trim()+".":"")+nmExtra;
+    $("send").href="https://wa.me/628000000000?text="+encodeURIComponent(t);
+  }
+  try{var td=new Date();$("dt").min=td.getFullYear()+"-"+String(td.getMonth()+1).padStart(2,"0")+"-"+String(td.getDate()).padStart(2,"0")}catch(e){}
+  render();
+  var h=document.querySelector("header");addEventListener("scroll",function(){h.classList.toggle("small",scrollY>40)},{passive:true});
+})();
+</script>
+</body>
+</html>
