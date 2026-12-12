@@ -68,7 +68,7 @@ textarea{width:100%;padding:12px;min-height:96px;resize:vertical}
 .mcard:focus-visible .frame{outline:3px solid var(--teal);outline-offset:2px}
 .price{font-size:15px;color:var(--ink2);margin:0}
 .band{position:relative;color:#F6F2EF;overflow:hidden;background:var(--dark)}
-.band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.28}
+.band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.18}
 .band .wrap{position:relative;padding-top:84px;padding-bottom:84px}
 .band blockquote{margin:0;font-family:"Bodoni Moda",serif;font-size:clamp(1.9rem,7.4vw,3.6rem);line-height:1.1;max-width:18ch}
 .band .src{font-size:14px;color:#E2DAD5;max-width:60ch;margin-top:20px}
@@ -136,7 +136,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;font-size:13px;color
 
 <!-- Sumber kutipan penuh, deskripsi produk Swan Heels dan Rose Mules di Bridestory: "Detail payet memakai swarovski asli dan mutiara yang bergaransi seumur hidup (bergaransi seumur hidup maksudnya jika setelah dipakai ada payet & swarovski yang copot boleh ditempelkan kembali free yang baru)". -->
 <section class="band">
- <img src="https://images.unsplash.com/photo-1522056683100-34f2f60f0094?w=1200&q=60&auto=format&fit=crop" width="1200" height="800" alt="" loading="lazy">
+ <img src="https://images.unsplash.com/photo-1522056683100-34f2f60f0094?w=800&q=60&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1522056683100-34f2f60f0094?w=600&q=60&auto=format&fit=crop 600w,https://images.unsplash.com/photo-1522056683100-34f2f60f0094?w=1200&q=60&auto=format&fit=crop 1200w" sizes="100vw" width="1200" height="800" alt="" loading="lazy">
  <div class="wrap">
   <blockquote>Payet dan Swarovski yang copot setelah dipakai, diganti yang baru. Gratis.</blockquote>
   <p class="src">Dari deskripsi produk Regis di Bridestory: "swarovski asli dan mutiara yang bergaransi seumur hidup (bergaransi seumur hidup maksudnya jika setelah dipakai ada payet &amp; swarovski yang copot boleh ditempelkan kembali free yang baru)".</p>
@@ -227,25 +227,26 @@ var f=function(d){return d.toLocaleDateString("id-ID",{day:"numeric",month:"long
 var fS=function(d){return d.toLocaleDateString("id-ID",{day:"numeric",month:"short"})};
 var inp=document.getElementById("wd");inp.min=iso(add(today(),1));
 function read(){if(inp.value){var p=inp.value.split("-");wd=new Date(+p[0],+p[1]-1,+p[2])}else wd=null}
-document.getElementById("chk").onsubmit=function(e){e.preventDefault();if(!inp.value){inp.focus();return}read();render()};
+document.getElementById("chk").onsubmit=function(e){e.preventDefault();if(!inp.value){document.getElementById("res").innerHTML='<p class="res-note warn">Isi tanggal pernikahan dulu.</p>';inp.focus();return}read();render()};
 inp.onchange=function(){read();render()};
 var short=false;
 function check(){
  var r=document.getElementById("res");short=false;if(!wd){r.innerHTML="";return}
  var t=today(),days=Math.round((wd-t)/864e5);
  if(days<1){r.innerHTML='<p class="res-note warn">Tanggal itu sudah lewat atau hari ini. Pilih tanggal pernikahan yang akan datang.</p>';return}
- var s=addM(wd,-3),e=addM(wd,-2),ap=add(wd,-42),h="";
+ var s=addM(wd,-3),e=addM(wd,-2),ap=add(wd,-49),h="";
  if(t<s){h='<p class="big">Hubungi Regis antara '+f(s)+' dan '+f(e)+'.</p><p class="res-note">Regis menyarankan 2 sampai 3 bulan sebelum hari H, dan "the sooner is better".</p>'}
  else if(t<=e){h='<p class="big">Anda di waktu ideal. Buat janji fitting minggu ini.</p>'}
  else if(t<=ap){h='<p class="big">Masih bisa, tapi jangan ditunda.</p><p class="res-note">Sudah lewat 2 bulan sebelum hari H. Desain perlu disetujui paling lambat '+f(ap)+'.</p>'}
- else{short=true;h='<p class="big warn">Hari H '+days+' hari lagi, lebih cepat dari 4 sampai 6 minggu pengerjaan.</p><p class="res-note">Tanyakan apakah masih bisa, atau ada ready made yang cocok. Pertanyaan ini ikut terkirim.</p>'}
+ else if(days>=31){h='<p class="big warn">Mepet. Hari H '+days+' hari lagi.</p><p class="res-note">Masih di dalam 4 sampai 6 minggu pengerjaan, tapi tanpa sisa waktu. Hubungi Regis hari ini.</p>'}
+ else{short=true;h='<p class="big warn">Hari H '+days+' hari lagi, kurang dari 4 minggu.</p><p class="res-note">Tanyakan apakah masih bisa, atau ada ready made yang cocok. Pertanyaan ini ikut terkirim.</p>'}
  if(!short)h+='<div class="cal"><div><b>'+fS(t<s?s:t)+'</b>buat janji</div><div><b>'+fS(ap)+'</b>desain disetujui, paling lambat</div><div><b>'+fS(wd)+'</b>hari H</div></div>';
  h+='<a class="next" href="#model">Lanjut pilih model</a>';r.innerHTML=h;
 }
-function render(){
- check();
+var lastD=-1;function render(){
+ var k=wd?+wd:0;if(k!==lastD){check();lastD=k}
  var t=today(),L=["Halo Regis, saya ingin buat janji fitting sepatu pengantin."];
- if(wd&&wd>t){L.push("Tanggal pernikahan: "+f(wd));if(short)L.push("Hari H kurang dari 6 minggu lagi. Apakah masih bisa, atau ada ready made yang cocok?")}
+ if(wd&&wd>t){L.push("Tanggal pernikahan: "+f(wd));if(short)L.push("Hari H kurang dari 4 minggu lagi. Apakah masih bisa, atau ada ready made yang cocok?")}
  if(sel!==null)L.push("Model yang saya suka: "+models[sel][0]);
  if(evt)L.push("Untuk: "+evt);
  if(venue)L.push("Venue: "+venue);

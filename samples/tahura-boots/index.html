@@ -28,7 +28,7 @@ h3{font-size:28px;font-weight:600;text-transform:none}
 /* 9 stitches per inch: each stitch + gap = 1in/9 */
 .stitch{height:5px;background:repeating-linear-gradient(90deg,var(--rose) 0 calc(1in / 18),transparent calc(1in / 18) calc(1in / 9))}
 .strip{background:var(--rose);color:var(--forest);font:600 14px/1.4 "Source Serif 4",serif;padding:8px 20px;text-align:center}
-.strip a{text-underline-offset:3px;display:inline-block;padding:12px 4px;margin:-12px 0}
+.strip a{text-underline-offset:3px;display:inline-block;padding:12px 4px;margin:-12px 0;min-height:44px}
 header{position:sticky;top:0;z-index:20;background:var(--forest);color:var(--paper);transition:height .25s}
 header .wrap{display:flex;justify-content:space-between;align-items:center;height:60px;transition:height .25s}
 header.small .wrap{height:48px}
@@ -70,7 +70,7 @@ header nav a.hide{display:none}
 .opt b{font-weight:600}
 .opt small{font-size:14px;color:var(--ink2);line-height:1.4}
 .opt[aria-pressed=true]{background:var(--paper)}
-.opt[aria-pressed=true]::before{background:var(--rose-d);border-color:var(--rose-d)}
+.opt[aria-pressed=true]::before{background:var(--forest);border-color:var(--forest)}
 .opt[aria-pressed=true]::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:5px;background:repeating-linear-gradient(90deg,var(--rose-d) 0 calc(1in / 18),transparent calc(1in / 18) calc(1in / 9))}
 .tier{font:600 14px/1.2 "Source Serif 4",serif;margin:14px 0 6px;color:var(--ink2)}
 /* ticket */
@@ -149,7 +149,7 @@ footer{background:var(--forest);color:var(--muted-l);padding:28px 0 100px;font-s
    <p class="src">Figures from the Stridewise review of Tahura, updated Dec 2025.</p>
   </div>
   <figure>
-   <img src="https://images.unsplash.com/photo-1605812860427-4024433a70fd?w=1000&q=70&auto=format&fit=crop" width="1000" height="1250" alt="Illustration: brown leather lace-up boot">
+   <img src="https://images.unsplash.com/photo-1605812860427-4024433a70fd?w=800&q=70&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1605812860427-4024433a70fd?w=600&q=70&auto=format&fit=crop 600w,https://images.unsplash.com/photo-1605812860427-4024433a70fd?w=1000&q=70&auto=format&fit=crop 1000w" sizes="(min-width:960px) 40vw, 100vw" loading="lazy" width="1000" height="1250" alt="Illustration: brown leather lace-up boot">
    <figcaption class="cap">Illustration photo, not a Tahura boot.</figcaption>
   </figure>
  </div>
@@ -258,7 +258,7 @@ footer{background:var(--forest);color:var(--muted-l);padding:28px 0 100px;font-s
 </section>
 </main>
 
-<div class="stickybar" id="sticky"><p style="margin:0 0 10px;font-size:15px;color:#D3DBD5">Start with a model</p><div class="quick" id="quick"></div></div>
+<div class="stickybar" id="sticky"><a class="btn" href="#spec">Start your boot spec</a></div>
 
 <footer><div class="wrap">
  <p>Concept by Polapikir Studio for Tahura Boots Co. Not the official site. Illustration photos from Unsplash (Maxim Hopman, Cohen Berg, Bernd Dittrich), not Tahura products. The WhatsApp number is an example number. Figures, quotes, models, leathers and prices come from Stridewise (updated Dec 2025), Stitchdown (2021 guide), Patina Project, r/goodyearwelt and Tahura's Instagram captions, checked 12 Dec 2026. Prices are a 2021 guide, not a quote. Order terms marked example are example data.</p>
@@ -283,7 +283,7 @@ function mk(o,k){var b=document.createElement("button");b.type="button";b.classN
 ["model","build","heel"].forEach(function(k){var box=document.querySelector('.opts[data-k="'+k+'"]');data[k].forEach(function(o){box.appendChild(mk(o,k))})});
 var L=document.getElementById("leathers");leathers.forEach(function(g){var t=document.createElement("p");t.className="tier";t.textContent=g[0];L.appendChild(t);var box=document.createElement("div");box.className="opts two";g[1].forEach(function(o){box.appendChild(mk(o,"leather"))});L.appendChild(box)});
 [].forEach.call(document.querySelectorAll(".check input"),function(x){x.onchange=render});
-document.getElementById("size").oninput=render;
+document.getElementById("size").oninput=function(){document.getElementById("wa").href="https://wa.me/"+WA+"?text="+encodeURIComponent(text())};
 var labels={model:"Model",leather:"Leather",build:"Construction",heel:"Heel"};
 function text(){
  var lines=["Hi Tahura, I'd like to order made-to-order boots. My spec:"];

@@ -61,6 +61,7 @@ input[type=date]{font:inherit;font-size:16px;color:var(--ink);background:#fff;bo
 .qty button{font:500 20px/1 "IBM Plex Sans";width:48px;height:48px;border:1px solid #8F95A0;background:transparent;color:var(--chalk);cursor:pointer}
 .qty output{flex:1;text-align:center;font-size:18px}
 .ticket{background:var(--paper);color:var(--ink);padding:22px 20px}
+.ticket .num{font-family:"Gloock",serif;font-size:clamp(4rem,18vw,6.5rem);line-height:.9;display:block}.ticket .num small{font:500 16px "IBM Plex Sans";margin-left:8px}
 .ticket .state{font-size:15px;padding:0 0 14px;margin:0 0 6px;border-bottom:1px solid var(--line)}
 .state.warn{color:#8A4B12}.state.err{color:var(--tie)}
 .ticket ol{list-style:none;margin:0;padding:0}
@@ -159,9 +160,7 @@ footer{padding:28px 0 96px;font-size:13px;color:var(--ink2)}
  <div class="wrap grid">
   <div>
    <h2>Jadwal setelan Anda</h2>
-   <p class="sub">KINGS menyebut setelan selesai 3 sampai 5 minggu setelah desain disetujui, dan 4 sampai 6 minggu di halaman kain Cerutti dan Drapers. Jadwal ini memakai angka terpanjang.</p>
-   <label class="lbl" for="planDate">Tanggal acara</label>
-   <input type="date" id="planDate" style="max-width:320px;width:100%">
+   <p class="sub">KINGS menyebut setelan selesai 3 sampai 5 minggu setelah desain disetujui, dan sekitar 4 sampai 6 minggu di halaman kain Cerutti dan Drapers di toko Bridestory-nya. Jadwal ini memakai angka terpanjang, ditambah satu minggu untuk fitting terakhir.</p>
    <span class="lbl" id="whoL">Setelan untuk</span>
    <div class="who" role="group" aria-labelledby="whoL">
     <button type="button" class="chip" aria-pressed="false">Pengantin pria</button>
@@ -171,7 +170,7 @@ footer{padding:28px 0 96px;font-size:13px;color:var(--ink2)}
     <button type="button" class="chip" aria-pressed="false">Kerja</button>
    </div>
    <span class="lbl" id="qtyL">Jumlah setelan</span>
-   <div class="qty" role="group" aria-labelledby="qtyL"><button type="button" id="minus" aria-label="Kurangi">&minus;</button><output id="qty" aria-live="polite">1</output><button type="button" id="plus" aria-label="Tambah">+</button></div>
+   <div class="qty" role="group" aria-labelledby="qtyL"><button type="button" id="minus" aria-label="Kurangi">&minus;</button><output id="qty">1</output><button type="button" id="plus" aria-label="Tambah">+</button></div>
   </div>
   <div>
    <div class="ticket" id="out" aria-live="polite"></div>
@@ -190,7 +189,7 @@ footer{padding:28px 0 96px;font-size:13px;color:var(--ink2)}
   <ul class="book" id="book"></ul>
   <div class="pay">
    <div><b>Bayar 50% saat sepakat</b><span>50% sisanya saat setelan diserahkan</span></div>
-   <div><b>Transfer, tunai, kartu kredit</b><span>Cicilan 0% juga tersedia lewat Bridestory</span></div>
+   <div><b>Transfer, tunai, kartu kredit</b><span>Cicilan 0% lewat Bridestory untuk Business Suit</span></div>
    <div><b>Alter seumur hidup</b><span>"Free alter for life", tertulis di halaman kain</span></div>
   </div>
  </div>
@@ -256,7 +255,7 @@ footer{padding:28px 0 96px;font-size:13px;color:var(--ink2)}
 <div class="sticky" id="sticky"><a class="btn" href="#jadwal">Hitung jadwal setelan</a></div>
 
 <footer><div class="wrap">
- <p>Konsep oleh Polapikir Studio untuk KINGS Tailor &amp; Co. Bukan situs resmi. Foto ilustrasi dari Unsplash (Pablo Lancaster Jones, engin akyurt), bukan produk KINGS. Nomor WhatsApp 0800 0000 0000 adalah nomor contoh. Harga, isi paket, lama pengerjaan, pembayaran, alter, konsultasi gratis, alamat, dan ulasan dari halaman KINGS di Bridestory (dicek 13 Des 2026), blog Bridestory, dan caption Instagram @kingstailorcojkt. Jadwal adalah perkiraan dari angka itu, bukan janji tanggal.</p>
+ <p>Konsep oleh Polapikir Studio untuk KINGS Tailor &amp; Co. Bukan situs resmi. Foto ilustrasi dari Unsplash (Pablo Lancaster Jones, engin akyurt), bukan produk KINGS. Nomor WhatsApp 0800 0000 0000 adalah nomor contoh. Harga, isi paket, lama pengerjaan, pembayaran, alter, konsultasi gratis, alamat, dan ulasan dari halaman KINGS di Bridestory (dicek 13 Des 2026), blog Bridestory, dan caption Instagram @kingstailorcojkt. Jadwal adalah perkiraan dari angka itu, bukan janji tanggal. Konsep ini disusun karena kingstailorandco.com dan Linktree KINGS tidak bisa dibuka saat dicek 13 Des 2026.</p>
 </div></footer>
 
 <script>
@@ -266,12 +265,12 @@ var cloths=[
  {n:"MTO Program",m:"Semi wool, katun, atau flanel. Single breasted, double breasted, tuxedo, sports jacket. Gratis pocket square",p:4250000},
  {n:"Business Suit, single breasted",m:"Jas dan celana, 1 kemeja custom, 1 pocket square",p:7500000},
  {n:"Business Suit, double breasted",m:"Jas dan celana",p:7500000},
- {n:"Paladino",m:"Katun atau linen. Setelan atau jas",p:8000000},
+ {n:"Paladino",m:"Katun atau linen",p:8000000},
  {n:"Sebastiano Veronese",m:"Jas dan celana",p:8000000},
  {n:"Spence & Bryson",m:"Jas dan celana linen",p:8500000},
- {n:"Holland & Sherry",m:"Korduroi atau moleskin. Setelan atau jas",p:12000000},
- {n:"Cerutti",m:"Jas dan celana. Ada opsi jas saja. 4 sampai 6 minggu",p:16000000,long:1},
- {n:"Drapers",m:"Wol Italia, untuk pernikahan atau kerja. 4 sampai 6 minggu",p:19000000,long:1}
+ {n:"Holland & Sherry",m:"Korduroi atau moleskin",p:12000000},
+ {n:"Cerutti",m:"Jas dan celana. Sekitar 4 sampai 6 minggu",p:16000000,long:1},
+ {n:"Drapers",m:"Wol Italia. Sekitar 4 sampai 6 minggu",p:19000000,long:1}
 ];
 var rp=function(v){return "Rp"+v.toLocaleString("id-ID")};
 var book=document.getElementById("book"),sel=null,who=null,date=null,qty=1;
@@ -290,23 +289,23 @@ function parse(s){if(!s)return null;var p=s.split("-");return new Date(+p[0],+p[
 function add(d,n){var x=new Date(d);x.setDate(x.getDate()+n);return x}
 var fmt=function(d){return d.toLocaleDateString("id-ID",{weekday:"long",day:"numeric",month:"long",year:"numeric"})};
 var fS=function(d){return d.toLocaleDateString("id-ID",{day:"numeric",month:"short"})};
-var hd=document.getElementById("heroDate"),pd=document.getElementById("planDate");
-hd.min=pd.min=iso(add(today(),1));
-function setDate(v){date=parse(v);hd.value=pd.value=v||"";render()}
-pd.onchange=function(){setDate(pd.value)};
-document.getElementById("heroForm").onsubmit=function(e){e.preventDefault();setDate(hd.value);document.getElementById("jadwal").scrollIntoView();pd.focus({preventScroll:true})};
+var hd=document.getElementById("heroDate");
+hd.min=iso(add(today(),1));
+function setDate(v){date=parse(v);render(true)}
+hd.onchange=function(){setDate(hd.value)};
+document.getElementById("heroForm").onsubmit=function(e){e.preventDefault();if(!hd.value){hd.focus();return}setDate(hd.value);var j=document.getElementById("jadwal");j.scrollIntoView();j.setAttribute("tabindex","-1");j.focus({preventScroll:true})};
 var status="";
 function plan(){
  var t=today(),out=document.getElementById("out");status="";
- if(!date){out.innerHTML='<p class="empty">Isi tanggal acara. Jadwal konsultasi, persetujuan desain, dan setelan selesai muncul di sini.</p>';return}
+ if(!date){out.innerHTML='<p class="empty">Isi tanggal acara di bagian atas. Jadwal konsultasi, persetujuan desain, dan setelan selesai muncul di sini.</p><a class="link2" href="#top">Isi tanggal acara</a>';return}
  var days=Math.round((date-t)/864e5);
  if(days<1){out.innerHTML='<p class="state err">Tanggal itu sudah lewat atau hari ini. Pilih tanggal acara yang akan datang.</p>';return}
  var lng=sel!==null&&cloths[sel].long,up=lng?42:35,lo=lng?28:21;
  var earliest=add(t,3);
  if(add(earliest,lo)>add(date,-1)){status="short";out.innerHTML='<p class="state err">Acara '+days+' hari lagi. Bahkan dengan pengerjaan tercepat yang disebut KINGS ('+lo/7+' minggu), setelan selesai setelah hari H. Tanyakan langsung apakah masih bisa. Pertanyaan ini ikut terkirim.</p>';return}
- var a=add(date,-up),h="";
- if(a<earliest){a=earliest;status="tight";h='<p class="state warn">Mepet. Kalau pengerjaan makan waktu paling lama ('+up/7+' minggu), setelan selesai setelah hari H. Sebaiknya konsultasi minggu ini, dan tanyakan apakah bisa didahulukan.</p>'}
- else h='<p class="state">Waktunya cukup. Acara '+Math.round(days/7)+' minggu lagi.</p>';
+ var a=add(date,-up-7),h='<span class="num">'+Math.floor(days/7)+'<small>minggu lagi</small></span>';
+ if(a<earliest){a=earliest;status="tight";h+='<p class="state warn">Mepet. Kalau pengerjaan makan waktu paling lama ('+up/7+' minggu), setelan selesai setelah hari H. Sebaiknya konsultasi minggu ini, dan tanyakan apakah bisa didahulukan.</p>'}
+ else h+='<p class="state">Waktunya cukup, termasuk satu minggu untuk fitting terakhir.</p>';
  var c=add(a,-7);if(c<add(t,2))c=add(t,2);if(c>a)c=a;
  var f1=add(a,lo),f2=add(a,up);if(f2>add(date,-1))f2=add(date,-1);
  h+='<ol><li><span class="d">'+fS(c)+'</span><span class="w">Konsultasi dan ukur, paling lambat. Janji dibuat minimal H-2.</span></li>'+
@@ -315,8 +314,8 @@ function plan(){
  '<li><span class="d">'+fS(date)+'</span><span class="w">Hari H.</span></li></ol>';
  out.innerHTML=h;
 }
-function render(){
- plan();document.getElementById("qty").textContent=qty;
+var last="";function render(force){
+ var key=(date?+date:0)+"|"+sel;if(force||key!==last){plan();last=key}document.getElementById("qty").textContent=qty;
  var t=today(),L=["Halo KINGS Tailor & Co., saya mau konsultasi setelan."];
  if(who)L.push("Untuk: "+who);
  if(qty>1)L.push("Jumlah setelan: "+qty);
@@ -328,7 +327,7 @@ function render(){
  var m=L.join("\n");document.getElementById("msg").textContent=m;
  document.getElementById("wa").href="https://wa.me/"+WA+"?text="+encodeURIComponent(m);
 }
-render();
+render(true);
 var h=document.getElementById("hd"),st=document.getElementById("sticky"),pl=document.getElementById("jadwal"),ps=document.getElementById("pesan");
 addEventListener("scroll",function(){h.classList.toggle("small",scrollY>40);var r=pl.getBoundingClientRect(),r2=ps.getBoundingClientRect();st.classList.toggle("on",scrollY>500&&(r.top>innerHeight||r.bottom<0)&&(r2.top>innerHeight||r2.bottom<0))},{passive:true});
 })();
