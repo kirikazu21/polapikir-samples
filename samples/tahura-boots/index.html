@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Tahura Boots Co. | Concept by Polapikir Studio</title>
+<meta name="description" content="Concept by Polapikir Studio for Tahura Boots Co. Not the official site.">
+<meta property="og:description" content="Concept by Polapikir Studio. Not the official site.">
+<style>
+@font-face{font-family:"Big Shoulders Display";src:url(fonts/big-shoulders-display-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:"Big Shoulders Display";src:url(fonts/big-shoulders-display-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url(fonts/source-serif-4-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url(fonts/source-serif-4-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url(fonts/source-serif-4-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{--forest:#17221B;--forest2:#22312A;--sage:#E3E7E0;--paper:#F6F7F4;--ink:#17221B;--ink2:#4C5A52;--line:#C7CEC6;--rose:#D9A08C;--rose-d:#C78670;--muted-l:#B8C4BC}
+*{box-sizing:border-box}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto!important}}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--sage);color:var(--ink);font:400 17px/1.6 "Source Serif 4",Georgia,serif;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:800;text-transform:uppercase;line-height:.92;margin:0;letter-spacing:.005em}
+h1{font-size:clamp(3.3rem,17vw,8.5rem)}
+h2{font-size:clamp(2.5rem,11vw,5rem)}
+h3{font-size:28px;font-weight:600}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+/* 9 stitches per inch: each stitch + gap = 1in/9 */
+.stitch{height:3px;background:repeating-linear-gradient(90deg,var(--rose) 0 calc(1in / 18),transparent calc(1in / 18) calc(1in / 9))}
+.strip{background:var(--rose);color:var(--forest);font:600 14px/1.4 "Source Serif 4",serif;padding:8px 20px;text-align:center}
+.strip a{text-underline-offset:3px}
+header{position:sticky;top:0;z-index:20;background:var(--forest);color:var(--paper);transition:height .25s}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:60px;transition:height .25s}
+header.small .wrap{height:48px}
+.word{font-family:"Big Shoulders Display",sans-serif;font-weight:800;font-size:24px;text-decoration:none;letter-spacing:.04em;min-height:44px;display:inline-flex;align-items:center}
+header nav a{font-size:15px;margin-left:18px;min-height:44px;display:inline-flex;align-items:center;text-underline-offset:4px}
+header nav a.hide{display:none}
+@media(min-width:760px){header nav a.hide{display:inline-flex}}
+/* hero */
+.hero{background:var(--forest);color:var(--paper);padding:40px 0 0;overflow:hidden}
+.hero .grid{display:grid;gap:28px}
+@media(min-width:960px){.hero .grid{grid-template-columns:7fr 5fr;align-items:end}}
+.hero h1 span{color:var(--rose);display:block}
+.hero .lead{font-size:19px;color:#D3DBD5;max-width:38ch;margin:20px 0 26px}
+.btn{font:600 17px/1 "Source Serif 4",serif;background:var(--rose);color:var(--forest);border:0;min-height:52px;padding:0 24px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;transition:background .15s,transform .1s}
+.btn:hover{background:var(--rose-d)}.btn:active{transform:translateY(1px)}
+.btn.ghost{background:transparent;color:inherit;border:1px solid currentColor}
+:focus-visible{outline:3px solid var(--rose);outline-offset:2px}
+.hero figure{margin:0;background:#2C3A32;position:relative}
+.hero figure img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.cap{font-size:13px;color:var(--ink2);margin-top:6px}
+.hero .cap{color:var(--muted-l);padding:8px 0 0}
+.facts{display:flex;flex-wrap:wrap;gap:0;border-top:1px solid #3A4A41;margin-top:34px}
+.facts div{flex:1 1 50%;padding:14px 0;border-bottom:1px solid #3A4A41;font-size:15px;color:#D3DBD5}
+@media(min-width:760px){.facts div{flex:1 1 25%;border-bottom:0}}
+.facts b{display:block;font:800 30px/1 "Big Shoulders Display",sans-serif;color:var(--paper);margin-bottom:4px}
+.src{font-size:13px;color:var(--muted-l);margin:10px 0 18px}
+/* spec builder */
+.spec{padding:72px 0}
+.spec .head p{color:var(--ink2);max-width:56ch}
+.steps{display:grid;gap:40px;margin-top:36px}
+@media(min-width:960px){.steps{grid-template-columns:7fr 5fr;gap:56px;align-items:start}}
+.block{margin-bottom:34px}
+.block h3{margin-bottom:4px}
+.block .hint{font-size:15px;color:var(--ink2);margin:0 0 12px}
+.opts{display:grid;grid-template-columns:1fr;gap:8px}
+@media(min-width:560px){.opts.two{grid-template-columns:1fr 1fr}}
+.opt{font:inherit;text-align:left;background:var(--paper);border:1px solid var(--line);color:var(--ink);padding:12px 14px;min-height:52px;cursor:pointer;display:flex;flex-direction:column;gap:2px}
+.opt b{font-weight:600}
+.opt small{font-size:14px;color:var(--ink2);line-height:1.4}
+.opt[aria-pressed=true]{background:var(--forest);color:var(--paper);border-color:var(--forest)}
+.opt[aria-pressed=true] small{color:#C9D3CC}
+.tier{font:600 14px/1.2 "Source Serif 4",serif;margin:14px 0 6px;color:var(--ink2)}
+/* ticket */
+.ticket{position:sticky;top:70px;background:var(--forest);color:var(--paper);padding:0 0 20px}
+.ticket .stitch{margin:0}
+.ticket .in{padding:18px 20px 0}
+.ticket h3{color:var(--rose)}
+.ticket dl{margin:14px 0 0;display:grid;grid-template-columns:auto 1fr;gap:8px 14px;font-size:15px}
+.ticket dt{color:var(--muted-l)}
+.ticket dd{margin:0}
+.ticket dd.no{color:#8FA197;font-style:italic}
+.ticket .btn{width:100%;margin-top:18px}
+.ticket .row2{display:flex;gap:8px;margin-top:8px}
+.ticket .row2 .btn{margin-top:0;font-size:15px}
+.note{font-size:13px;color:var(--muted-l);margin:12px 0 0}
+.tag{display:inline-block;font-size:12px;border:1px solid currentColor;padding:0 6px;margin-left:4px;opacity:.85}
+/* tracing */
+.trace{background:var(--paper);padding:72px 0}
+.trace .grid{display:grid;gap:32px}
+@media(min-width:960px){.trace .grid{grid-template-columns:5fr 7fr;gap:56px}}
+.trace figure{margin:0;background:#D6DCD5}
+.trace figure img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.check label{display:flex;gap:12px;align-items:flex-start;min-height:48px;padding:12px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.check input[type=checkbox]{width:22px;height:22px;margin-top:3px;accent-color:var(--forest);flex:none}
+.check label span small{display:block;font-size:14px;color:var(--ink2)}
+.field{margin-top:18px}
+.field label{display:block;font-weight:600;margin-bottom:6px}
+.field input{font:inherit;font-size:16px;width:100%;max-width:360px;min-height:50px;padding:0 12px;border:1px solid #7D8A82;background:#fff;color:var(--ink);border-radius:0}
+.quote{border-left:3px solid var(--rose);padding:2px 0 2px 16px;margin:24px 0 0;font-style:italic;color:var(--ink2)}
+/* craft band */
+.craft{background:var(--forest2);color:var(--paper);padding:72px 0}
+.craft .grid{display:grid;gap:28px}
+@media(min-width:960px){.craft .grid{grid-template-columns:1fr 1fr 1fr}}
+.craft figure{margin:0;background:#2F3E36}
+.craft figure img{aspect-ratio:1/1;object-fit:cover;width:100%}
+.craft .cap{color:var(--muted-l)}
+.craft blockquote{margin:0 0 10px;font-size:clamp(1.3rem,4.6vw,1.7rem);line-height:1.3}
+.craft cite{font-style:normal;font-size:13px;color:var(--muted-l)}
+/* price */
+.price{padding:72px 0 64px}
+.ptable{width:100%;border-collapse:collapse;margin-top:26px;font-size:17px}
+.ptable th,.ptable td{text-align:left;padding:14px 4px;border-bottom:1px solid var(--line)}
+.ptable th{font-weight:400;color:var(--ink2)}
+.ptable td{font:800 28px/1 "Big Shoulders Display",sans-serif;text-align:right}
+footer{background:var(--forest);color:var(--muted-l);padding:28px 0 100px;font-size:13px}
+.stickybar{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;display:none}
+.stickybar .btn{width:100%;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+@media(max-width:959px){.stickybar.on{display:block}}
+</style>
+</head>
+<body>
+<div class="strip">Concept by Polapikir Studio for Tahura Boots Co. Not the official site. <a href="https://www.instagram.com/polapikirstudio/" rel="noopener">@polapikirstudio</a></div>
+<header id="hd"><div class="wrap">
+ <a class="word" href="#top">TAHURA</a>
+ <nav><a class="hide" href="#trace">Foot tracing</a><a class="hide" href="#price">Price guide</a><a href="#spec">Start your spec</a></nav>
+</div></header>
+
+<main id="top">
+<!-- Evidence: Stridewise review (updated Dec 2025): "hand stitched welting that pulls off a remarkable 9 stitches per inch", "signature rose gold welt stitch", "workshop of eight people", "forty to sixty pairs ... per month", "order through his Instagram DMs or the Whatsapp number", "Tahura doesn't have a website". IG bio: "BANDUNG BOOTS MAKER", "We ship worldwide". -->
+<section class="hero">
+ <div class="wrap grid">
+  <div>
+   <h1>Hand-welted in Bandung. <span>Nine to the inch.</span></h1>
+   <p class="lead">Made-to-order boots from Abay's workshop of eight. Pick a model and leather, send your foot tracing, and your whole spec lands in one WhatsApp message.</p>
+   <a class="btn" href="#spec">Start your boot spec</a>
+   <div class="facts">
+    <div><b>9 SPI</b>hand-stitched welt</div>
+    <div><b>8</b>people in the workshop</div>
+    <div><b>40 to 60</b>pairs a month</div>
+    <div><b>~3 months</b>typical turnaround</div>
+   </div>
+   <p class="src">Figures from the Stridewise review of Tahura, updated Dec 2025.</p>
+  </div>
+  <figure>
+   <img src="https://images.unsplash.com/photo-1605812860427-4024433a70fd?w=1000&q=70&auto=format&fit=crop" width="1000" height="1250" alt="Illustration: brown leather lace-up boot">
+   <figcaption class="cap">Illustration photo, not a Tahura boot.</figcaption>
+  </figure>
+ </div>
+ <div class="stitch" style="margin-top:40px" role="img" aria-label="A line of nine stitches per inch"></div>
+</section>
+
+<!-- Spec builder. Sources: model names from IG captions, Stridewise, Patina Project; leathers named in IG captions Nov to Dec 2026 and Stitchdown MTM options; construction and heel lists from Stitchdown guide (2021). Nothing is pre-selected. -->
+<section class="spec" id="spec">
+ <div class="wrap">
+  <div class="head">
+   <h2>Build your spec</h2>
+   <p>Everything Abay usually has to ask in DMs, in one place. Pick what you know, skip what you don't. Modifications are welcome, so treat each choice as a starting point.</p>
+  </div>
+  <div class="steps">
+   <div>
+    <div class="block"><h3>Model</h3><p class="hint">Names from Tahura's own posts and owner reviews.</p><div class="opts two" data-k="model"></div></div>
+    <div class="block"><h3>Leather</h3><p class="hint">Leathers Tahura has named in recent posts. Price tiers from Stitchdown's 2021 guide.</p><div id="leathers"></div></div>
+    <div class="block"><h3>Construction</h3><p class="hint">Tahura's construction styles listed by Stitchdown.</p><div class="opts two" data-k="build"></div></div>
+    <div class="block"><h3>Heel</h3><div class="opts two" data-k="heel"></div></div>
+   </div>
+   <aside class="ticket" aria-label="Your spec">
+    <div class="stitch"></div>
+    <div class="in">
+     <h3>Your spec</h3>
+     <dl id="sheet"></dl>
+     <a class="btn" id="wa" href="#" target="_blank" rel="noopener">Send spec on WhatsApp</a>
+     <div class="row2"><button class="btn ghost" type="button" id="copy">Copy spec</button><a class="btn ghost" href="#trace">Add tracing</a></div>
+     <p class="note">0800 0000 0000 (+62 800 0000 0000) <span class="tag">example number</span>. The real number goes here when the site is live.</p>
+    </div>
+   </aside>
+  </div>
+ </div>
+</section>
+
+<!-- Evidence: Stridewise "You'll send foot tracings to get the most accurate fit", "Abay used this to modify the last to the shape of my foot", "please make sure to ask a friend for assistance in tracing and measuring your foot... ball of feet, instep", "Do not underestimate how crucial exact foot tracing is". -->
+<section class="trace" id="trace">
+ <div class="wrap grid">
+  <figure>
+   <img src="https://images.unsplash.com/photo-1787005241178-c9006ea9610b?w=900&q=70&auto=format&fit=crop" width="900" height="1125" alt="Illustration: hand tracing a pattern on leather with a pen" loading="lazy">
+   <figcaption class="cap">Illustration photo, not Tahura's workshop.</figcaption>
+  </figure>
+  <div>
+   <h2>Your tracing shapes the last</h2>
+   <p style="color:var(--ink2)">Abay adjusts the last to the outline and measurements you send. Tick what you have ready; it goes into your spec.</p>
+   <div class="check">
+    <label><input type="checkbox" data-t="Both feet traced on paper, standing, with a friend holding the pen upright"><span>Both feet traced, standing up<small>Ask a friend to hold the pen straight while you stand with your weight even.</small></span></label>
+    <label><input type="checkbox" data-t="Ball of foot measured (circumference, both feet)"><span>Ball of foot measured<small>Tape around the widest part, both feet.</small></span></label>
+    <label><input type="checkbox" data-t="Instep measured (both feet)"><span>Instep measured<small>Tape around the top of the arch, both feet.</small></span></label>
+    <label><input type="checkbox" data-t="Tracings scanned or photographed flat, with a ruler in frame"><span>Scanned or photographed flat<small>Keep a ruler in the photo so the scale can be checked.</small></span></label>
+   </div>
+   <div class="field"><label for="size">Your size in another brand (optional)</label><input id="size" placeholder="e.g. Red Wing 9D, Nike US 10"></div>
+   <p class="quote">"Do not underestimate how crucial exact foot tracing is." Stridewise, on ordering from Tahura</p>
+  </div>
+ </div>
+</section>
+
+<!-- Evidence: Stitchdown "outsole stitching ... highest (and most precise) stitches-per-inch", "double-welt construction ... pretty much one of a kind"; reddit r/goodyearwelt "To date, these are the best fitting boots I've gotten." -->
+<section class="craft">
+ <div class="wrap grid">
+  <div>
+   <blockquote>"Some of the highest (and most precise) stitches-per-inch of any Indonesian makers, and they do it by hand."</blockquote>
+   <cite>Stitchdown, Indonesian Bootmakers guide</cite>
+  </div>
+  <figure>
+   <img src="https://images.unsplash.com/photo-1762380831526-c5205ee367c6?w=800&q=70&auto=format&fit=crop" width="800" height="800" alt="Illustration: two pieces of leather laid on a surface" loading="lazy">
+   <figcaption class="cap">Illustration photo, not Tahura leather.</figcaption>
+  </figure>
+  <div>
+   <blockquote>"To date, these are the best fitting boots I've gotten."</blockquote>
+   <cite>Owner review on r/goodyearwelt, Tahura Merkusi NST</cite>
+  </div>
+ </div>
+</section>
+
+<!-- Source: Stitchdown guide (published 2021) price range, shipping included; Stridewise Altilis spec price 530 USD (ordered Nov 2023). -->
+<section class="price" id="price">
+ <div class="wrap">
+  <h2>Price guide</h2>
+  <p style="color:var(--ink2);max-width:58ch">Starting prices by leather, shipping included, as published by Stitchdown in 2021. Today's prices are confirmed by Tahura when you send your spec.</p>
+  <table class="ptable">
+   <tr><th scope="row">Local leather</th><td>$280+</td></tr>
+   <tr><th scope="row">Imported leather</th><td>$350+</td></tr>
+   <tr><th scope="row">Horsebutt</th><td>$400+</td></tr>
+   <tr><th scope="row">Shell cordovan</th><td>$600+</td></tr>
+  </table>
+  <p class="cap">For reference: an Altilis brogue cap toe in Maryam horsebutt, ordered November 2023, was US$530 (Stridewise review).</p>
+  <p style="margin-top:28px"><a class="btn" href="#spec" style="background:var(--forest);color:var(--paper)">Build your spec</a></p>
+ </div>
+</section>
+</main>
+
+<div class="stickybar" id="sticky"><a class="btn" href="#spec">Start your boot spec</a></div>
+
+<footer><div class="wrap">
+ <p>Concept by Polapikir Studio for Tahura Boots Co. Not the official site. Illustration photos from Unsplash (Maxim Hopman, Cohen Berg, Bernd Dittrich), not Tahura products. The WhatsApp number is an example number. Figures, quotes, models, leathers and prices come from Stridewise (updated Dec 2025), Stitchdown (2021 guide), Patina Project, r/goodyearwelt and Tahura's Instagram captions, checked 12 Dec 2026. Prices are a 2021 guide, not a quote.</p>
+</div></footer>
+
+<script>
+(function(){
+var WA="6280000000000";
+var data={
+ model:[["Altilis","Service boot. Brogue cap toe in the Stridewise review"],["Benjamina 2.0","Lace-to-toe boot"],["Captoelari","Cap toe in 6, 7 or 8 inch, or plain toe"],["Edulis","Shown with double hand welt"],["Gaharu","Shown on the ghr24 last"],["Merkusi NST",""],["My own design","Describe it in the message"]],
+ build:[["Storm welt",""],["Norwegian",""],["Veldtschoen",""],["Flat welt",""]],
+ heel:[["Block",""],["Logger",""],["Cuban",""],["Not sure yet",""]]
+};
+var leathers=[["Local leather, from $280",[["Javan natural cowhide",""],["Javan pull-up cowhide","Olive or red brown"],["Camel Javan cowhide",""]]],
+ ["Imported leather, from $350",[["Horween Chromexcel",""],["Tochigi",""]]],
+ ["Horsebutt, from $400",[["Maryam horsebutt TPR","Maryam Tannery, Italy"],["Guidi reverse horsebutt","Black"],["Shinki oiled horsebutt",""]]],
+ ["Shell cordovan, from $600",[["Horween shell cordovan",""]]],
+ ["Something else",[["Special request","Tahura can often source special leathers"]]]];
+var pick={model:null,leather:null,build:null,heel:null};
+function mk(o,k){var b=document.createElement("button");b.type="button";b.className="opt";b.dataset.k=k;b.dataset.v=o[0];b.setAttribute("aria-pressed","false");b.innerHTML="<b>"+o[0]+"</b>"+(o[1]?"<small>"+o[1]+"</small>":"");
+ b.onclick=function(){var on=pick[k]===o[0];pick[k]=on?null:o[0];[].forEach.call(document.querySelectorAll('.opt[data-k="'+k+'"]'),function(x){x.setAttribute("aria-pressed",x.dataset.v===pick[k])});render()};return b}
+["model","build","heel"].forEach(function(k){var box=document.querySelector('.opts[data-k="'+k+'"]');data[k].forEach(function(o){box.appendChild(mk(o,k))})});
+var L=document.getElementById("leathers");leathers.forEach(function(g){var t=document.createElement("p");t.className="tier";t.textContent=g[0];L.appendChild(t);var box=document.createElement("div");box.className="opts two";g[1].forEach(function(o){box.appendChild(mk(o,"leather"))});L.appendChild(box)});
+[].forEach.call(document.querySelectorAll(".check input"),function(x){x.onchange=render});
+document.getElementById("size").oninput=render;
+var labels={model:"Model",leather:"Leather",build:"Construction",heel:"Heel"};
+function text(){
+ var lines=["Hi Tahura, I'd like to order made-to-order boots. My spec:"];
+ Object.keys(labels).forEach(function(k){if(pick[k])lines.push(labels[k]+": "+pick[k])});
+ var tr=[].filter.call(document.querySelectorAll(".check input"),function(x){return x.checked}).map(function(x){return "- "+x.dataset.t});
+ if(tr.length)lines.push("Fit info ready:\n"+tr.join("\n"));
+ var s=document.getElementById("size").value.trim();if(s)lines.push("Size in another brand: "+s);
+ lines.push("Could you confirm the current price, turnaround and shipping to my country?");
+ return lines.join("\n");
+}
+function render(){
+ var dl=document.getElementById("sheet"),h="";
+ Object.keys(labels).forEach(function(k){h+="<dt>"+labels[k]+"</dt>"+(pick[k]?"<dd>"+pick[k]+"</dd>":'<dd class="no">not chosen</dd>')});
+ var n=[].filter.call(document.querySelectorAll(".check input"),function(x){return x.checked}).length;
+ h+="<dt>Tracing</dt>"+(n?"<dd>"+n+" of 4 ready</dd>":'<dd class="no">not yet</dd>');
+ dl.innerHTML=h;
+ document.getElementById("wa").href="https://wa.me/"+WA+"?text="+encodeURIComponent(text());
+}
+document.getElementById("copy").onclick=function(){var b=this,t=text();var done=function(){b.textContent="Copied";setTimeout(function(){b.textContent="Copy spec"},1600)};
+ if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(done,function(){prompt("Copy your spec:",t)});else prompt("Copy your spec:",t)};
+render();
+var hd=document.getElementById("hd"),st=document.getElementById("sticky"),sp=document.getElementById("spec");
+addEventListener("scroll",function(){hd.classList.toggle("small",scrollY>40);var r=sp.getBoundingClientRect();st.classList.toggle("on",scrollY>500&&(r.top>innerHeight||r.bottom<0))},{passive:true});
+})();
+</script>
+</body>
+</html>

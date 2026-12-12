@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>KINGS Tailor &amp; Co. | Konsep oleh Polapikir Studio</title>
+<meta name="description" content="Konsep oleh Polapikir Studio untuk KINGS Tailor &amp; Co. Bukan situs resmi.">
+<meta property="og:description" content="Konsep oleh Polapikir Studio. Bukan situs resmi.">
+<style>
+@font-face{font-family:"Instrument Serif";src:url(fonts/instrument-serif-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url(fonts/instrument-serif-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"IBM Plex Sans";src:url(fonts/ibm-plex-sans-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"IBM Plex Sans";src:url(fonts/ibm-plex-sans-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+:root{--bg:#F3F4F1;--ink:#1B2230;--ink2:#4E5565;--line:#D3D6CF;--navy:#1B2230;--tie:#7B2D26;--tie-d:#5F211C;--paper:#FFFFFF;--ok:#2F5D46;--warn:#8A4B12}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 "IBM Plex Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;letter-spacing:-.01em;line-height:1.02;margin:0}
+h1{font-size:clamp(2.75rem,12vw,5.75rem)}
+h2{font-size:clamp(2.1rem,8vw,3.6rem)}
+h1 em,h2 em{font-style:italic}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.strip{background:var(--ink);color:#E9EBE6;font-size:13px;padding:8px 20px;text-align:center}
+.strip a{color:#fff;text-underline-offset:3px}
+header{position:sticky;top:0;z-index:20;background:rgba(243,244,241,.96);border-bottom:1px solid transparent;transition:padding .25s,border-color .25s}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;transition:height .25s}
+header.small .wrap{height:50px}header.small{border-color:var(--line)}
+.word{font-family:"Instrument Serif",serif;font-size:24px;text-decoration:none;letter-spacing:.01em;min-height:44px;display:inline-flex;align-items:center;gap:6px}
+.word i{font-size:.8em}
+header nav a{font-size:14px;text-decoration:none;margin-left:18px;min-height:44px;display:inline-flex;align-items:center}
+header nav a:not(.go){display:none}
+@media(min-width:760px){header nav a:not(.go){display:inline-flex}}
+.go{font-weight:500;border-bottom:1px solid currentColor}
+/* hero */
+.hero{display:grid;gap:0}
+.hero .txt{padding:36px 20px 28px}
+.hero p.lead{font-size:18px;max-width:34ch;color:var(--ink2);margin:18px 0 22px}
+.hero figure{margin:0;position:relative;background:#C9CCC4;aspect-ratio:4/5;overflow:hidden}
+.hero figure img{width:100%;height:100%;object-fit:cover}
+.cap{font-size:12.5px;color:var(--ink2);margin-top:6px}
+.hero .cap{position:absolute;left:0;right:0;bottom:0;margin:0;padding:10px 14px;background:rgba(27,34,48,.82);color:#EEF0EC}
+.datebox{background:var(--paper);border:1px solid var(--line);padding:16px;max-width:420px}
+.datebox label{display:block;font-size:14px;font-weight:500;margin-bottom:6px}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+input[type=date]{font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid #8F95A0;padding:0 12px;min-height:48px;flex:1 1 180px;border-radius:0}
+.btn{font:500 16px/1 "IBM Plex Sans",sans-serif;background:var(--tie);color:#fff;border:0;min-height:48px;padding:0 20px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;transition:background .15s,transform .1s}
+.btn:hover{background:var(--tie-d)}.btn:active{transform:translateY(1px)}
+:focus-visible{outline:3px solid var(--tie);outline-offset:2px}
+.small-note{font-size:13px;color:var(--ink2);margin:8px 0 0}.small-note a{display:inline-block;padding:13px 0;margin:-13px 0}
+@media(min-width:900px){
+ .hero{grid-template-columns:6fr 6fr;min-height:calc(100vh - 100px)}
+ .hero .txt{padding:72px 56px 48px max(20px,calc((100vw - 1180px)/2 + 20px));align-self:center}
+ .hero figure{aspect-ratio:auto}
+}
+/* facts band */
+.facts{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg)}
+.facts ul{list-style:none;margin:0;padding:14px 20px;display:flex;gap:10px 28px;flex-wrap:wrap;font-size:14px;max-width:1180px;margin:0 auto}
+.facts li b{font-weight:500}
+/* planner */
+.planner{padding:64px 0 72px}
+.planner .head{max-width:640px}
+.planner .head p{color:var(--ink2);margin:14px 0 0}
+.who{display:flex;gap:8px;flex-wrap:wrap;margin:28px 0 8px}
+.chip{font:inherit;font-size:15px;background:transparent;border:1px solid #8F95A0;color:var(--ink);min-height:44px;padding:0 16px;cursor:pointer;border-radius:999px}
+.chip[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.line{position:relative;margin:28px 0 0;padding:0;list-style:none;border-left:2px solid var(--ink);}
+.line li{position:relative;padding:0 0 22px 22px}
+.line li::before{content:"";position:absolute;left:-7px;top:7px;width:12px;height:12px;background:var(--bg);border:2px solid var(--ink);border-radius:50%}
+.line li.key::before{background:var(--tie);border-color:var(--tie)}
+.line .d{font-family:"Instrument Serif",serif;font-size:26px;line-height:1.1;display:block}
+.line .w{font-size:14px;color:var(--ink2)}
+.state{padding:12px 14px;margin:18px 0 0;font-size:15px;border-left:4px solid var(--ok);background:#E7EEE9}
+.state.warn{border-color:var(--warn);background:#F4EBDF}
+.state.err{border-color:var(--tie);background:#F3E3E1}
+.empty{color:var(--ink2);font-size:15px;margin-top:22px;border:1px dashed #9CA1AA;padding:14px}
+.cols{display:grid;gap:40px}.cols>div{min-width:0}
+@media(min-width:900px){.cols{grid-template-columns:5fr 7fr;gap:64px}}
+/* cloth rail */
+.rail-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0 0 12px}
+.rail-h h3{font-size:30px}
+.rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;margin:0 -20px;padding-left:20px;padding-right:20px}
+.cloth{flex:0 0 74%;max-width:250px;scroll-snap-align:start;text-align:left;font:inherit;color:inherit;background:var(--paper);border:1px solid var(--line);padding:0;cursor:pointer}
+@media(min-width:900px){.rail{flex-wrap:wrap;overflow:visible;margin:0;padding:0}.cloth{flex:0 0 calc(33.333% - 8px);max-width:none}}
+.sw{height:70px;display:block}
+.cloth .t{display:block;padding:12px 14px 14px}
+.cloth b{display:block;font-weight:500;font-size:15px;line-height:1.3}
+.cloth .p{display:block;font-family:"Instrument Serif",serif;font-size:24px;margin-top:6px}
+.cloth .m{display:block;font-size:13px;color:var(--ink2)}
+.cloth[aria-pressed=true]{outline:3px solid var(--ink);outline-offset:-3px}
+.cloth[aria-pressed=true] .t::after{content:"Dipilih";display:inline-block;margin-top:8px;font-size:12px;background:var(--ink);color:#fff;padding:2px 8px}
+.qs{margin:24px 0 0;padding:0;border:0}
+.qs legend{font-weight:500;margin-bottom:6px}
+.qs label{display:flex;gap:10px;align-items:flex-start;min-height:44px;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px;cursor:pointer}
+.qs input{width:20px;height:20px;margin-top:2px;accent-color:var(--ink);flex:none}
+.send{margin-top:26px;background:var(--ink);color:#EEF0EC;padding:20px}
+.send pre{white-space:pre-wrap;font:400 14px/1.55 "IBM Plex Sans",sans-serif;margin:10px 0 16px;color:#DDE1DA}
+.send .lbl{font-size:13px;color:#B9BFC9}
+.send .btn{width:100%}
+.send .small-note{color:#B9BFC9}
+/* chalk band */
+.chalk{background:var(--navy) repeating-linear-gradient(90deg,transparent 0 46px,rgba(255,255,255,.08) 46px 47px);color:#EEF0EC;padding:72px 0}
+.chalk .grid{display:grid;gap:32px}
+@media(min-width:900px){.chalk .grid{grid-template-columns:7fr 5fr;align-items:end}}
+.chalk blockquote{margin:0;font-family:"Instrument Serif",serif;font-size:clamp(1.9rem,7vw,3.1rem);line-height:1.1}
+.chalk blockquote em{color:#E7B9B2}
+.chalk .src{font-size:13px;color:#B9BFC9;margin-top:16px}
+.chalk p{color:#D6DAD3}
+.chalk figure{margin:0;background:#3A3F48}
+.chalk figure img{aspect-ratio:1/1;object-fit:cover;width:100%}
+.chalk .cap{color:#B9BFC9}
+/* process */
+.proc{padding:72px 0}
+.proc ol{list-style:none;margin:32px 0 0;padding:0;display:grid;gap:0;border-top:1px solid var(--ink)}
+.proc li{display:grid;grid-template-columns:1fr;gap:4px;padding:18px 0;border-bottom:1px solid var(--line)}
+@media(min-width:760px){.proc li{grid-template-columns:260px 1fr;gap:24px}}
+.proc li h3{font-size:26px}
+.proc li p{margin:0;color:var(--ink2)}
+.proc .q{font-size:13px;color:var(--ink2);display:block;margin-top:4px}
+/* reviews */
+.rev{background:var(--paper);padding:64px 0;border-top:1px solid var(--line)}
+.rev .score{font-family:"Instrument Serif",serif;font-size:clamp(3.5rem,16vw,7rem);line-height:.9}
+.rev .grid{display:grid;gap:28px}
+@media(min-width:900px){.rev .grid{grid-template-columns:4fr 8fr}}
+.rev blockquote{margin:0 0 18px;padding:0 0 18px;border-bottom:1px solid var(--line);font-size:18px}
+.rev cite{display:block;font-style:normal;font-size:13px;color:var(--ink2);margin-top:6px}
+/* visit */
+.visit{padding:64px 0 80px}
+.visit .grid{display:grid;gap:24px}
+@media(min-width:900px){.visit .grid{grid-template-columns:1fr 1fr}}
+.visit address{font-style:normal;font-size:18px}
+.link2{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px;font-weight:500}
+footer{border-top:1px solid var(--line);padding:28px 0 96px;font-size:13px;color:var(--ink2)}
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;display:none}
+.sticky .btn{width:100%;box-shadow:0 6px 18px rgba(27,34,48,.25)}
+@media(max-width:899px){.sticky.on{display:block}}
+.tag{display:inline-block;font-size:11.5px;border:1px solid #9CA1AA;padding:0 6px;margin-left:6px;color:var(--ink2);vertical-align:middle}
+.send .tag{border-color:#6D7480;color:#B9BFC9}
+</style>
+</head>
+<body>
+<div class="strip">Konsep oleh Polapikir Studio untuk KINGS Tailor &amp; Co. Bukan situs resmi. <a href="https://www.instagram.com/polapikirstudio/" rel="noopener">@polapikirstudio</a></div>
+<header id="hd"><div class="wrap">
+ <a class="word" href="#top">KINGS <i>Tailor &amp; Co.</i></a>
+ <nav><a href="#kain">Kain</a><a href="#proses">Proses</a><a href="#kunjungan">Kunjungan</a><a class="go" href="#rencana">Hitung jadwal</a></nav>
+</div></header>
+
+<main id="top">
+<!-- Bukti: IG bio "Personalised Suitmaker (By Appointment)", alamat Jl. Birah 1 no.8 Senopati; Bridestory: lead time 3-5 minggu setelah disetujui, 4-6 minggu di halaman kain. Friksi: jadwal mepet dan harga "tergantung kain". -->
+<section class="hero">
+ <div class="txt">
+  <h1>Jas untuk hari H, <em>dihitung mundur</em> dari tanggalnya.</h1>
+  <p class="lead">Dipotong dan dijahit tangan di workshop KINGS di Jakarta. Isi tanggal acara, lihat kapan harus mulai, pilih kain dengan harga yang jelas, lalu kirim semuanya ke WhatsApp dalam satu pesan.</p>
+  <form class="datebox" id="heroForm">
+   <label for="heroDate">Tanggal acara</label>
+   <div class="row"><input type="date" id="heroDate" required><button class="btn" type="submit">Hitung jadwal saya</button></div>
+   <p class="small-note">Belum ada tanggal? <a href="#kain">Lihat kain dan harganya dulu.</a></p>
+  </form>
+ </div>
+ <figure>
+  <img src="https://images.unsplash.com/photo-1745270029066-8c1dfb37c03c?w=1200&q=70&auto=format&fit=crop" width="1200" height="1500" alt="Ilustrasi: pria merapikan jas formal">
+  <figcaption class="cap">Foto ilustrasi, bukan produk KINGS Tailor &amp; Co.</figcaption>
+ </figure>
+</section>
+
+<div class="facts" aria-label="Ringkasan layanan">
+ <ul>
+  <li><b>Konsultasi gratis</b>, dengan janji temu</li>
+  <li><b>Alter seumur hidup</b></li>
+  <li><b>50%</b> saat sepakat, <b>50%</b> saat setelan diserahkan</li>
+  <li>Jakarta, Bali, Surabaya, Makassar</li>
+ </ul>
+</div>
+
+<!-- Fitur andalan. Sumber harga: bridestory.com/kings-tailor-co/store dicek 13 Des 2026. Lead time: tab info Bridestory (3-5 minggu) dan halaman kain Drapers/Cerutti (4-6 minggu). Batas dipakai angka terpanjang, 6 minggu. -->
+<section class="planner" id="rencana">
+ <div class="wrap cols">
+  <div>
+   <div class="head">
+    <h2>Rencana setelan <em>Anda</em></h2>
+    <p>KINGS menyebut setelan selesai 3 sampai 5 minggu setelah desain disetujui, dan 4 sampai 6 minggu untuk kain impor. Jadwal di bawah memakai angka terpanjang supaya aman.</p>
+   </div>
+   <div class="who" role="group" aria-label="Setelan untuk siapa">
+    <button type="button" class="chip" aria-pressed="false" data-who="Pengantin pria">Pengantin pria</button>
+    <button type="button" class="chip" aria-pressed="false" data-who="Bestman">Bestman</button>
+    <button type="button" class="chip" aria-pressed="false" data-who="Ayah pengantin">Ayah pengantin</button>
+    <button type="button" class="chip" aria-pressed="false" data-who="Page boy">Page boy</button>
+    <button type="button" class="chip" aria-pressed="false" data-who="Kerja atau acara lain">Kerja atau acara lain</button>
+   </div>
+   <label for="planDate" style="display:block;font-weight:500;margin-top:18px">Tanggal acara</label>
+   <div class="row" style="max-width:420px;margin-top:6px"><input type="date" id="planDate"></div>
+   <div id="out" aria-live="polite"><p class="empty">Isi tanggal acara untuk melihat kapan konsultasi, ukur, dan setelan selesai.</p></div>
+  </div>
+
+  <div id="kain">
+   <div class="rail-h"><h3>Pilih kain</h3><span class="small-note" style="margin:0">Geser untuk melihat semua</span></div>
+   <div class="rail" id="rail" role="group" aria-label="Pilihan kain"></div>
+   <p class="small-note">Harga mulai, termasuk kain, dari toko KINGS di Bridestory (dicek 13 Des 2026). Kata KINGS: "In the end, the price depends on the fabric." Warna kotak hanya penanda, bukan warna kain.</p>
+
+   <fieldset class="qs">
+    <legend>Tambahkan pertanyaan ke pesan</legend>
+    <label><input type="checkbox" value="Berapa kali fitting sampai setelan jadi?"> Berapa kali fitting sampai setelan jadi?</label>
+    <label><input type="checkbox" value="Apakah tim bisa datang ke rumah atau kantor untuk ukur?"> Apakah tim bisa datang ke rumah atau kantor untuk ukur?</label>
+    <label><input type="checkbox" value="Apakah harga sudah termasuk kemeja?"> Apakah harga sudah termasuk kemeja?</label>
+    <label><input type="checkbox" value="Saya di luar Jakarta. Bagaimana prosesnya?"> Saya di luar Jakarta. Bagaimana prosesnya?</label>
+   </fieldset>
+
+   <div class="send">
+    <span class="lbl">Pesan yang akan terkirim</span>
+    <pre id="msg"></pre>
+    <a class="btn" id="wa" href="#" target="_blank" rel="noopener">Kirim ke WhatsApp KINGS</a>
+    <p class="small-note">0800 0000 0000 <span class="tag">nomor contoh</span>. Nomor asli dipasang saat website jadi.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- Bukti gaya: caption IG 9 Nov 2026 "soft spalla camicia shoulders. A relaxed take on classic tailoring"; blog Bridestory soal ketiak dan bantalan bahu tipis. -->
+<section class="chalk">
+ <div class="wrap grid">
+  <div>
+   <blockquote>"Single-breasted, notch lapels, patch pockets and <em>soft spalla camicia shoulders</em>. A relaxed take on classic tailoring."</blockquote>
+   <p class="src">Caption Instagram @kingstailorcojkt, 9 Nov 2026</p>
+   <p>Bahu dijahit seperti lengan kemeja, bantalan tipis, ruang ketiak cukup untuk bergerak. Setelan yang tetap rapi waktu memeluk tamu satu per satu.</p>
+  </div>
+  <figure>
+   <img src="https://images.unsplash.com/photo-1683106185141-a3be4992d0c5?w=900&q=70&auto=format&fit=crop" width="900" height="900" alt="Ilustrasi: tekstur kain wol cokelat dari dekat" loading="lazy">
+   <figcaption class="cap">Foto ilustrasi, bukan kain KINGS.</figcaption>
+  </figure>
+ </div>
+</section>
+
+<!-- Sumber proses: Bridestory about "The bespoke process starts with you discussing your needs with us, before selecting cloth and styling details. We will then measure you." Jumlah fitting tidak dipublikasikan, jadi dijadikan pertanyaan. -->
+<section class="proc" id="proses">
+ <div class="wrap">
+  <h2>Dari obrolan sampai <em>alter seumur hidup</em></h2>
+  <ol>
+   <li><h3>Ngobrol dulu</h3><p>Acara apa, dipakai di mana, gaya yang disuka. Konsultasi gratis, dengan janji temu.<span class="q">KINGS minta janji dibuat paling lambat H-2 sebelum datang.</span></p></li>
+   <li><h3>Pilih kain dan detail</h3><p>Lapel, saku, kancing, bahu. Kain dari Cerutti, Drapers, Holland &amp; Sherry, Spence &amp; Bryson, Paladino, dan lainnya.</p></li>
+   <li><h3>Diukur</h3><p>Lalu dipotong dan dijahit tangan di workshop Jakarta.</p></li>
+   <li><h3>Fitting dan serah</h3><p>Setelan selesai 3 sampai 5 minggu setelah desain disetujui. Pelunasan 50% saat setelan diserahkan.<span class="q">Jumlah fitting belum dipublikasikan. Centang pertanyaannya di atas supaya ikut terkirim.</span></p></li>
+   <li><h3>Alter kapan saja</h3><p>Badan berubah, setelan ikut. "Free alter for life."</p></li>
+  </ol>
+ </div>
+</section>
+
+<!-- Sumber: bridestory.com/kings-tailor-co tab reviews (30), direktori Bridestory "5/5 (30 reviews)". Nama pengulas sengaja tidak ditampilkan. -->
+<section class="rev">
+ <div class="wrap grid">
+  <div><div class="score">5/5</div><p class="small-note">Dari 30 ulasan di Bridestory</p></div>
+  <div>
+   <blockquote>"They have a lot of fabrics, and they absolutely will guide you for exactly what you need. The service is great! So is the fitting!"<cite>Ulasan pengantin pria di Bridestory, Nov 2019</cite></blockquote>
+   <blockquote>"Provide honest opinion &amp; consultation even after service hour.. bahkan cuma nanya2 dan belom ada niatan bikin suits."<cite>Ulasan di Bridestory, Nov 2019</cite></blockquote>
+   <a class="link2" href="https://www.bridestory.com/kings-tailor-co" rel="noopener" target="_blank">Baca semua ulasan di Bridestory</a>
+  </div>
+ </div>
+</section>
+
+<section class="visit" id="kunjungan">
+ <div class="wrap grid">
+  <div><h2>Datang ke <em>Senopati</em></h2></div>
+  <div>
+   <address>Jl. Birah 1 no. 8 (Vault Jakarta)<br>Senopati, Kebayoran Baru, Jakarta Selatan 12180</address>
+   <p class="small-note">Dengan janji temu. Juga melayani Bali, Surabaya, dan Makassar.</p>
+   <a class="link2" href="https://www.google.com/maps/search/?api=1&query=Jl.+Birah+1+no.+8+Senopati+Jakarta" target="_blank" rel="noopener">Buka di Google Maps</a><br>
+   <a class="btn" href="#rencana" style="margin-top:12px">Buat janji lewat rencana setelan</a>
+  </div>
+ </div>
+</section>
+</main>
+
+<div class="sticky" id="sticky"><a class="btn" href="#rencana">Hitung jadwal setelan</a></div>
+
+<footer><div class="wrap">
+ <p>Konsep oleh Polapikir Studio untuk KINGS Tailor &amp; Co. Bukan situs resmi. Foto ilustrasi dari Unsplash (Pablo Lancaster Jones, engin akyurt), bukan produk KINGS. Nomor WhatsApp 0800 0000 0000 adalah nomor contoh. Harga, lama pengerjaan, pembayaran, alter, alamat, dan ulasan diambil dari halaman KINGS di Bridestory (dicek 13 Des 2026) dan caption Instagram @kingstailorcojkt. Jadwal di rencana setelan adalah perkiraan dari angka itu, bukan janji tanggal.</p>
+</div></footer>
+
+<script>
+(function(){
+var WA="6280000000000";
+var cloths=[
+ {n:"MTO Program",m:"Semi wool, katun, atau flanel. Jas dan celana",p:4250000,c:"#6B6F75"},
+ {n:"Business Suit",m:"Single atau double breasted. Versi single breasted termasuk 1 kemeja dan pocket square",p:7500000,c:"#2A3345"},
+ {n:"Paladino",m:"Katun atau linen. Setelan atau jas",p:8000000,c:"#B9A98C"},
+ {n:"Sebastiano Veronese",m:"Jas dan celana",p:8000000,c:"#3E4A3D"},
+ {n:"Spence & Bryson linen",m:"Jas dan celana linen",p:8500000,c:"#D8CFBF"},
+ {n:"Holland & Sherry",m:"Korduroi atau moleskin",p:12000000,c:"#6E4B33"},
+ {n:"Lanificio F.lli Cerutti",m:"Wol Italia. Ada opsi jas saja",p:16000000,c:"#1F2536"},
+ {n:"Drapers",m:"Wol Italia. Untuk pernikahan atau kerja",p:19000000,c:"#33302E"}
+];
+var rp=function(v){return "Rp"+v.toLocaleString("id-ID")};
+var rail=document.getElementById("rail"),sel=null,who=null,date=null;
+cloths.forEach(function(c,i){
+ var b=document.createElement("button");b.type="button";b.className="cloth";b.setAttribute("aria-pressed","false");
+ b.innerHTML='<span class="sw" style="background:'+c.c+'"></span><span class="t"><b>'+c.n.replace("&","&amp;")+'</b><span class="m">'+c.m+'</span><span class="p">mulai '+rp(c.p)+'</span></span>';
+ b.onclick=function(){sel=(sel===i)?null:i;[].forEach.call(rail.children,function(x,j){x.setAttribute("aria-pressed",j===sel)});render()};
+ rail.appendChild(b);
+});
+[].forEach.call(document.querySelectorAll(".chip"),function(ch){ch.onclick=function(){
+ var on=ch.getAttribute("aria-pressed")==="true";
+ [].forEach.call(document.querySelectorAll(".chip"),function(x){x.setAttribute("aria-pressed","false")});
+ if(!on){ch.setAttribute("aria-pressed","true");who=ch.dataset.who}else who=null;render()}});
+[].forEach.call(document.querySelectorAll(".qs input"),function(x){x.onchange=render});
+function today(){var d=new Date();d.setHours(0,0,0,0);return d}
+function iso(d){var m=d.getMonth()+1,dd=d.getDate();return d.getFullYear()+"-"+(m<10?"0":"")+m+"-"+(dd<10?"0":"")+dd}
+function parse(s){if(!s)return null;var p=s.split("-");return new Date(+p[0],+p[1]-1,+p[2])}
+function add(d,n){var x=new Date(d);x.setDate(x.getDate()+n);return x}
+var fmt=function(d){return d.toLocaleDateString("id-ID",{weekday:"long",day:"numeric",month:"long",year:"numeric"})};
+var fmtS=function(d){return d.toLocaleDateString("id-ID",{day:"numeric",month:"long"})};
+var hd=document.getElementById("heroDate"),pd=document.getElementById("planDate");
+hd.min=pd.min=iso(add(today(),1));
+function setDate(v){date=parse(v);hd.value=pd.value=v||"";render()}
+pd.onchange=function(){setDate(pd.value)};
+document.getElementById("heroForm").onsubmit=function(e){e.preventDefault();setDate(hd.value);document.getElementById("rencana").scrollIntoView();pd.focus({preventScroll:true})};
+function render(){
+ var out=document.getElementById("out"),t=today(),html="";
+ if(date){
+  var days=Math.round((date-t)/864e5);
+  if(days<1){html='<p class="state err">Tanggal itu sudah lewat atau hari ini. Pilih tanggal acara yang akan datang.</p>'}
+  else{
+   var approve=add(date,-42),consult=add(approve,-7);
+   if(days<22){html='<p class="state err">Acara '+days+' hari lagi, lebih cepat dari waktu pengerjaan yang disebut KINGS (3 sampai 5 minggu). Tanyakan langsung apakah masih bisa. Pertanyaan ini ikut terkirim.</p>'}
+   else if(consult<t){html='<p class="state warn">Acara '+Math.round(days/7)+' minggu lagi. Masih masuk 3 sampai 5 minggu pengerjaan, tapi tidak ada sisa waktu. Sebaiknya konsultasi minggu ini.</p>'}
+   else{html='<p class="state">Waktunya cukup. Acara '+Math.round(days/7)+' minggu lagi.</p>'}
+   if(days>=22){
+    var c=consult<t?add(t,2):consult,a=approve<t?add(t,3):approve;
+    html+='<ol class="line"><li><span class="d">'+fmtS(c)+'</span><span class="w">Konsultasi dan ukur, paling lambat. Buat janji minimal 2 hari sebelumnya.</span></li>'+
+    '<li class="key"><span class="d">'+fmtS(a)+'</span><span class="w">Desain dan kain disetujui, bayar 50%. Pengerjaan dimulai.</span></li>'+
+    '<li><span class="d">'+fmtS(add(a,21))+' sampai '+fmtS(add(a,42))+'</span><span class="w">Setelan selesai, fitting, pelunasan 50%.</span></li>'+
+    '<li><span class="d">'+fmt(date)+'</span><span class="w">Hari H.</span></li></ol>';
+   }
+  }
+ }else html='<p class="empty">Isi tanggal acara untuk melihat kapan konsultasi, ukur, dan setelan selesai.</p>';
+ out.innerHTML=html;
+ var L=["Halo KINGS Tailor & Co., saya mau konsultasi setelan."];
+ if(who)L.push("Untuk: "+who);
+ if(date&&date>t){L.push("Tanggal acara: "+fmt(date));if(Math.round((date-t)/864e5)<22)L.push("Acara kurang dari 3 minggu lagi. Apakah masih bisa dikerjakan?")}
+ if(sel!==null)L.push("Kain yang ingin dilihat: "+cloths[sel].n+" (di Bridestory mulai "+rp(cloths[sel].p)+")");
+ var q=[].filter.call(document.querySelectorAll(".qs input"),function(x){return x.checked}).map(function(x){return "- "+x.value});
+ if(q.length)L.push("Pertanyaan:\n"+q.join("\n"));
+ L.push("Kapan jadwal konsultasi yang kosong?");
+ var m=L.join("\n");
+ document.getElementById("msg").textContent=m;
+ document.getElementById("wa").href="https://wa.me/"+WA+"?text="+encodeURIComponent(m);
+}
+render();
+var h=document.getElementById("hd"),st=document.getElementById("sticky"),pl=document.getElementById("rencana");
+addEventListener("scroll",function(){h.classList.toggle("small",scrollY>40);var r=pl.getBoundingClientRect();st.classList.toggle("on",scrollY>500&&(r.top>innerHeight||r.bottom<0))},{passive:true});
+})();
+</script>
+</body>
+</html>
